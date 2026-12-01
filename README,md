@@ -1,0 +1,27 @@
+# Employee Data Analysis
+
+## Project Overview
+This project focuses on cleaning and analysing employee data using Python.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+## Tasks Completed
+1. Load employee data using Pandas.
+2. Identify missing values.
+3. Remove duplicate records.
+4. Handle missing values.
+5. Check data types.
+6. Detect outliers.
+7. Standardise text data.
+8. Generate a summary report.
+9. Export cleaned data to CSV.
+
+## Project Output
+Cleaned employee data is saved as clean_data.csv.
+
+## Author
+Dhanush K
