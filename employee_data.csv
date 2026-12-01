@@ -1,0 +1,17 @@
+
+Student_ID,Name,Age,Gender,City,Marks,Attendance,Join_Date
+101,Arun,20,Male,Chennai,85,90,2024-01-10
+102, Priya ,21,Female,Mumbai,90,95,2024-01-12
+103,Ravi,,Male,Chennai,78,80,2024-01-15
+104,Anu,22,Female,Delhi,92,88,2024-01-18
+105,Kumar,21,Male,Mumbai,,75,2024-01-20
+106,Meena,20,Female,Chennai,88,,2024-01-22
+107,Raj,23,Male,Delhi,150,92,2024-01-25
+108,Sita,21,Female,Mumbai,82,85,2024-01-28
+109,John,22,Male,Chennai,76,78,2024-02-01
+110,Anu,22,Female,Delhi,92,88,2024-01-18
+111,Divya,20,Female,Chennai,89,91,2024-02-05
+112,Karthik,21,Male,Mumbai,84,87,2024-02-10
+113,Manoj,,Male,Delhi,79,82,2024-02-15
+114,Lakshmi,22,Female,Chennai,95,96,2024-02-20
+115,Surya,20,Male,Mumbai,81,84,2024-02-25
